@@ -70,7 +70,7 @@ I'm an AI/ML engineer with more than five years of programming experience in Pyt
         </a>
       </td>
       <td>
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=itsalissonsilva&theme=github_dark" alt="GitHub Profile Summary" />
+        <img title="Movement is life, stillness is death" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=itsalissonsilva&theme=github_dark" alt="GitHub Profile Summary" />
       </td>
     </tr>
   </table>
