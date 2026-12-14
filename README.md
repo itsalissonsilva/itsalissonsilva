@@ -2,7 +2,7 @@
 
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/solar.png)]()
 
-I'm an AI/ML engineer with more than five years of programming experience in Python from both academia and work experiences. I'm very interested in emerging technologies like generative artificial intelligence and quantum computing. My toolkit includes tools such as PySpark for data processing, scikit-learn and PyTorch for model development, Databricks for collaborative data engineering and machine learning workflows and AWS for cloud-based solutions. Currently, I'm focused on developing and implementing practical AI/ML applications while pursuing research in AI safety and mechanistic interpretability.
+I'm an AI/ML engineer with more than five years of programming experience in Python from both academia and work experiences. I'm very interested in emerging technologies like generative artificial intelligence and quantum computing. My toolkit includes tools such as PySpark for data processing, scikit-learn and PyTorch for model development, Databricks for collaborative data engineering and machine learning workflows and AWS for cloud-based solutions. Currently, I'm focused on developing and implementing practical AI/ML applications while pursuing research in AI safety and interpretability.
 
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/cloudy.png)]()
 
